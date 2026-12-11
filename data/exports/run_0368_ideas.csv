@@ -1,0 +1,3 @@
+title,format,demand_score,rationale,product_file_path,product_status
+Gpt-6.3 Astra: AI Prompt Pack,prompt_pack,0.60728,"AI-adjacent keyword; a curated prompt pack is a low-effort, high-value product.",data/exports/products/0040-gpt-6-3-astra-ai-prompt-pack.md,ready
+Telegram Api: Developer Quickstart & SOP,sop,0.3208888888888889,Developer-tool keyword; a standard operating procedure / quickstart guide reduces onboarding friction.,data/exports/products/0041-telegram-api-developer-quickstart-sop.md,draft
